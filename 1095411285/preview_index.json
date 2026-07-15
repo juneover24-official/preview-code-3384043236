@@ -1,7 +1,7 @@
 {
   "qq_number": "3384043236",
   "group_number": "1095411285",
-  "updated_at": "2026-06-30T15:00:06+00:00",
+  "updated_at": "2026-07-15T09:19:00+00:00",
   "skins": [
     {
       "name": "雨天のmiKu牌薄荷糖",
@@ -14,6 +14,12 @@
       "file": "雨天の弥留在冬季的乐章.bdi",
       "thumb": "雨天の弥留在冬季的乐章.bdi_py_26_light_thumb.png",
       "full": "雨天の弥留在冬季的乐章.bdi_py_26_light_thumb.png"
+    },
+    {
+      "name": "雨天の幼刀凌",
+      "file": "雨天の幼刀凌.bdi",
+      "thumb": "雨天の幼刀凌.bdi_py_26_light_thumb.png",
+      "full": "雨天の幼刀凌.bdi_py_26_light_thumb.png"
     }
   ]
 }
