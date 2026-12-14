@@ -1,7 +1,7 @@
 {
   "qq_number": "3384043236",
   "group_number": "1095411285",
-  "updated_at": "2026-07-15T09:19:00+00:00",
+  "updated_at": "2026-12-14T10:28:35+00:00",
   "skins": [
     {
       "name": "雨天のmiKu牌薄荷糖",
@@ -20,6 +20,13 @@
       "file": "雨天の幼刀凌.bdi",
       "thumb": "雨天の幼刀凌.bdi_py_26_light_thumb.png",
       "full": "雨天の幼刀凌.bdi_py_26_light_thumb.png"
+    },
+    {
+      "name": "雨に濡れた石畳",
+      "file": "雨に濡れた石畳.bdi",
+      "thumb": "雨に濡れた石畳.bdi_py_26_light_thumb.png",
+      "full": "雨に濡れた石畳.bdi_py_26_light_thumb.png",
+      "file_id": "1dcd543157972ef9366526ce4d499252"
     }
   ]
 }
